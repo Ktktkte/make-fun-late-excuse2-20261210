@@ -10,7 +10,7 @@ Entry for the make.fun bounty [The Funniest One-Line Excuse for Being Late](http
 
 `main.ts` writes a single one-line excuse (max 200 characters) to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
 
-The excuse: my calendar quietly moved the meeting an hour later all by itself, and my alarm just agreed with it — so I arrived exactly on time for a meeting that had already left.
+The excuse: my smart lock picked the exact minute I had to leave to install a firmware update, so I was held hostage in my own apartment by a door that now only speaks percent complete.
 
 ## Run
 
